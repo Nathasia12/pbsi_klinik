@@ -1,0 +1,2 @@
+streamlit==1.68.0
+gspread==6.2.1

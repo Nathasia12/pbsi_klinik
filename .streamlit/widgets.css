@@ -1,0 +1,43 @@
+/* Field wrappers rendered by Streamlit 1.68. Keep the shared mint theme on other surfaces. */
+:is(
+  [data-testid="stTextInputRootElement"]:has(> input:enabled),
+  [data-testid="stNumberInputContainer"]:has(> input:enabled),
+  [data-testid="stTextAreaRootElement"]:has(> textarea:enabled),
+  [data-testid="stDateInputField"]:not([data-disabled]),
+  .stSelectbox div:has(> input[role="combobox"]:enabled),
+  .stMultiSelect div:has(> [data-testid="stMultiSelectTagsContainer"] input:enabled)
+):not([data-disabled], [data-invalid], [data-has-error], :has([aria-invalid="true"])) {
+  background-color: #FFFFFF;
+}
+
+:is(
+  [data-testid="stTextInputRootElement"]:has(> input:enabled),
+  [data-testid="stNumberInputContainer"]:has(> input:enabled),
+  [data-testid="stTextAreaRootElement"]:has(> textarea:enabled),
+  [data-testid="stDateInputField"]:not([data-disabled]),
+  .stSelectbox div:has(> input[role="combobox"]:enabled),
+  .stMultiSelect div:has(> [data-testid="stMultiSelectTagsContainer"] input:enabled)
+):not(:focus-within, [data-focus-within], [data-disabled], [data-invalid], [data-has-error], :has([aria-invalid="true"])) {
+  border-color: #AEB9B7;
+}
+
+:is(.stTextInput, .stNumberInput, .stTextArea, .stSelectbox, .stMultiSelect)
+  :is(input, textarea):enabled::placeholder,
+[data-testid="stDateInputField"]:not([data-disabled]) [role="spinbutton"][data-placeholder="true"] {
+  color: #566563;
+  opacity: 1;
+}
+
+.st-key-patient_list [data-testid="stExpander"] > details {
+  background-color: #FFFFFF;
+  border: 1px solid #AEB9B7;
+}
+
+.st-key-patient_list [data-testid="stExpander"] > details > summary p {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.st-key-pembayaran[data-test-column-count="1"] .st-key-payment_bill_list {
+  max-height: 300px;
+}

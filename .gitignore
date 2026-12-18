@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.env
+credentials/
+service-account.json
+.streamlit/secrets.toml
